@@ -1,0 +1,6 @@
+{
+  "name": "IVOCAB",
+  "description": "Simple, fast flashcards, Notepad import, and vocabulary story builder to memorize words.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
